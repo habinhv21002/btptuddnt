@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="JAVA_MODULE" version="4">
+  <component name="NewModuleRootManager" inherit-compiler-output="true">
+    <exclude-output />
+    <content url="file://$MODULE_DIR$">
+      <excludeFolder url="file://$MODULE_DIR$/Lab1_I_Am_Rich/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab1_I_Am_Rich/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab1_I_Am_Rich/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab2_MiCard/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab2_MiCard/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab2_MiCard/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab3_Dicee/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab3_Dicee/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab3_Dicee/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab4_Magic_8_Ball/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab4_Magic_8_Ball/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab4_Magic_8_Ball/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab5_Xylophone/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab5_Xylophone/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab5_Xylophone/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab6_Quizzler/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab6_Quizzler/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab6_Quizzler/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab7_Destini/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab7_Destini/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab7_Destini/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab8_BMI_Calculator/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab8_BMI_Calculator/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab8_BMI_Calculator/build" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab9_Clima/.dart_tool" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab9_Clima/.pub" />
+      <excludeFolder url="file://$MODULE_DIR$/Lab9_Clima/build" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
